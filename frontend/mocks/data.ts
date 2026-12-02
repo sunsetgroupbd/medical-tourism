@@ -1,4 +1,5 @@
 import { Destination, Hospital, Specialty, Testimonial, FAQItem, ProcessStep } from "@/types";
+import { targetHospitals } from "./targetHospitals";
 
 // Raw hospital records - includes verified and unverified
 export const allHospitalsRaw: Hospital[] = [
@@ -478,11 +479,27 @@ export const allHospitalsRaw: Hospital[] = [
     admissionProcess: [],
     faq: [],
   },
+  ...targetHospitals,
 ];
+
+const COUNTRY_PRIORITY: Record<string, number> = {
+  China: 0,
+  Thailand: 1,
+  India: 2,
+  Malaysia: 3,
+  Turkey: 4,
+  Singapore: 5,
+};
 
 // MANDATORY BUSINESS RULE: Service/data layer verification filtering
 export const getVerifiedHospitals = (): Hospital[] => {
-  return allHospitalsRaw.filter((hospital) => hospital.verified === true);
+  return allHospitalsRaw
+    .filter((hospital) => hospital.verified === true)
+    .sort((a, b) => {
+      const pA = COUNTRY_PRIORITY[a.country] ?? 99;
+      const pB = COUNTRY_PRIORITY[b.country] ?? 99;
+      return pA - pB;
+    });
 };
 
 export const getVerifiedHospitalsByCountry = (country: string): Hospital[] => {

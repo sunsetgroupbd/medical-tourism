@@ -1,13 +1,29 @@
 import { Hospital } from "@/types";
 import { allHospitalsRaw } from "@/mocks/data";
 
+const COUNTRY_PRIORITY: Record<string, number> = {
+  China: 0,
+  Thailand: 1,
+  India: 2,
+  Malaysia: 3,
+  Turkey: 4,
+  Singapore: 5,
+};
+
 /**
  * MANDATORY BUSINESS RULE:
  * Only return hospitals where verified === true.
  * Verification filtering is strictly enforced at the data/service layer.
+ * China is prioritized as the primary initial market.
  */
 export async function getHospitals(): Promise<Hospital[]> {
-  return allHospitalsRaw.filter((hospital) => hospital.verified === true);
+  return allHospitalsRaw
+    .filter((hospital) => hospital.verified === true)
+    .sort((a, b) => {
+      const pA = COUNTRY_PRIORITY[a.country] ?? 99;
+      const pB = COUNTRY_PRIORITY[b.country] ?? 99;
+      return pA - pB;
+    });
 }
 
 /**

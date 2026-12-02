@@ -40,6 +40,8 @@ export interface Hospital {
   image: string;
   heroImage: string;
   verified: boolean; // MANDATORY BUSINESS RULE: Only show where verified === true
+  partnershipStatus?: "confirmed" | "proposed";
+  isPrimaryMarket?: boolean;
   specialties: string[];
   specialtiesBn: string[];
   accreditations: string[];

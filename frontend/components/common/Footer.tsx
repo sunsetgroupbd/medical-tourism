@@ -11,20 +11,20 @@ export const Footer: React.FC = () => {
 
   const destinations = isBn
     ? [
+        { href: "/destinations/china", label: "চীন (গুয়াংজু / কুনমিং / সাংহাই / বেইজিং)" },
         { href: "/destinations/thailand", label: "থাইল্যান্ড (ব্যাংকক)" },
-        { href: "/destinations/singapore", label: "সিঙ্গাপুর" },
+        { href: "/destinations/india", label: "ভারত (দিল্লি / চেন্নাই / কলকাতা)" },
         { href: "/destinations/malaysia", label: "মালয়েশিয়া (কুয়ালালামপুর)" },
-        { href: "/destinations/india", label: "ভারত (দিল্লি / চেন্নাই)" },
         { href: "/destinations/turkey", label: "তুরস্ক (ইস্তাম্বুল)" },
-        { href: "/destinations/china", label: "চীন (বেইজিং)" },
+        { href: "/destinations/singapore", label: "সিঙ্গাপুর" },
       ]
     : [
+        { href: "/destinations/china", label: "China (Guangzhou / Kunming / Shanghai / Beijing)" },
         { href: "/destinations/thailand", label: "Thailand (Bangkok)" },
-        { href: "/destinations/singapore", label: "Singapore" },
+        { href: "/destinations/india", label: "India (Delhi / Chennai / Kolkata)" },
         { href: "/destinations/malaysia", label: "Malaysia (Kuala Lumpur)" },
-        { href: "/destinations/india", label: "India (Delhi / Chennai)" },
         { href: "/destinations/turkey", label: "Turkey (Istanbul)" },
-        { href: "/destinations/china", label: "China (Beijing)" },
+        { href: "/destinations/singapore", label: "Singapore" },
       ];
 
   const specialties = isBn

@@ -8,6 +8,7 @@ import { routing } from "@/i18n/routing";
 import { getDestinations, getDestinationBySlug } from "@/lib/api/destinations";
 import { getHospitalsByCountry } from "@/lib/api/hospitals";
 import { HospitalCard } from "@/components/cards/HospitalCard";
+import { ChinaDestinationSections } from "@/components/destinations/ChinaDestinationSections";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
 import {
@@ -139,7 +140,11 @@ export default async function DestinationDetailPage({
                 <ArrowRight className="w-4 h-4 ml-1.5" />
               </Button>
               <Button href="#hospitals" variant="outline" size="md" className="text-white border-white/40 hover:bg-white/10 hover:text-white">
-                {t("verifiedHospitals")} ({verifiedHospitals.length})
+                {destination.slug === "china"
+                  ? isBn
+                    ? `টার্গেট ও পার্টনার নেটওয়ার্ক (${verifiedHospitals.length})`
+                    : `Target & Partner Network (${verifiedHospitals.length})`
+                  : `${t("verifiedHospitals")} (${verifiedHospitals.length})`}
               </Button>
             </div>
           </div>
@@ -248,16 +253,25 @@ export default async function DestinationDetailPage({
         <section className="space-y-6 scroll-mt-24" id="hospitals">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
-              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#247A52] uppercase tracking-wider mb-1">
+              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#147D78] uppercase tracking-wider mb-1">
                 <ShieldCheck className="w-4 h-4" />
-                <span>{isBn ? "যাচাইকৃত হাসপাতাল নেটওয়ার্ক" : "Strict Verification Protocol"}</span>
+                <span>
+                  {isBn
+                    ? "নেটওয়ার্ক সম্প্রসারিত হচ্ছে • স্বচ্ছ স্ট্যাটাস"
+                    : "Network Growing • Live Partner & Onboarding Status"}
+                </span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#102D46]">
-                {name}-এ {t("verifiedHospitals")}
+                {destination.slug === "china"
+                  ? isBn
+                    ? `${name}-এ টার্গেট ও পার্টনার হাসপাতাল নেটওয়ার্ক`
+                    : `${name} Target & Partner Hospital Network`
+                  : `${name}-এ ${t("verifiedHospitals")}`}
               </h2>
             </div>
             <span className="text-xs text-[#647580]">
-              {verifiedHospitals.length} {isBn ? "টি অনুমোদিত হাসপাতাল" : "accredited facilities"}
+              {verifiedHospitals.length}{" "}
+              {isBn ? "টি তালিকাভুক্ত হাসপাতাল" : "listed facilities"}
             </span>
           </div>
 
@@ -305,6 +319,11 @@ export default async function DestinationDetailPage({
             ))}
           </div>
         </section>
+
+        {/* China-Led Hubs, Specialty Guides, Cost Transparency, Practical Guide & Reassurance */}
+        {destination.slug === "china" && (
+          <ChinaDestinationSections locale={locale} hospitals={verifiedHospitals} />
+        )}
 
         {/* Conversion Request Section */}
         <section className="bg-[#102D46] text-white rounded-lg p-8 md:p-12 border border-[#183F5B] text-center space-y-4">

@@ -16,14 +16,26 @@ export function HospitalsListClient({ hospitals }: HospitalsListClientProps) {
   const t = useTranslations("hospitalsPage");
   const locale = useLocale();
 
-  const [selectedCountry, setSelectedCountry] = useState<string>("all");
+  const [selectedCountry, setSelectedCountry] = useState<string>("China");
   const [selectedSpecialty, setSelectedSpecialty] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
 
-  // Extract unique countries and specialties from verified hospitals
-  const countryOptions = useMemo(() => {
-    const countries = Array.from(new Set(hospitals.map((h) => h.country)));
-    return ["all", ...countries];
+  // Extract unique countries (China first as primary market) and counts
+  const { countryOptions, countryCounts } = useMemo(() => {
+    const counts: Record<string, number> = {};
+    hospitals.forEach((h) => {
+      counts[h.country] = (counts[h.country] || 0) + 1;
+    });
+    const priorityOrder = ["China", "Thailand", "India", "Malaysia", "Turkey", "Singapore"];
+    const countries = Array.from(new Set(hospitals.map((h) => h.country))).sort((a, b) => {
+      const idxA = priorityOrder.indexOf(a);
+      const idxB = priorityOrder.indexOf(b);
+      return (idxA === -1 ? 99 : idxA) - (idxB === -1 ? 99 : idxB);
+    });
+    return {
+      countryOptions: ["all", ...countries],
+      countryCounts: counts,
+    };
   }, [hospitals]);
 
   const specialtyOptions = useMemo(() => {
@@ -128,6 +140,8 @@ export function HospitalsListClient({ hospitals }: HospitalsListClientProps) {
           </span>
           {countryOptions.map((country) => {
             const isSelected = selectedCountry === country;
+            const count = country === "all" ? hospitals.length : (countryCounts[country] || 0);
+            const isPrimary = country === "China";
             return (
               <button
                 key={country}
@@ -136,10 +150,17 @@ export function HospitalsListClient({ hospitals }: HospitalsListClientProps) {
                 className={`px-3 py-1 text-xs font-medium rounded-full transition-colors cursor-pointer ${
                   isSelected
                     ? "bg-[#102D46] text-white"
+                    : isPrimary
+                    ? "bg-[#147D78]/10 text-[#147D78] hover:bg-[#147D78]/20 border border-[#147D78]/30"
                     : "bg-[#F3F6F5] text-[#647580] hover:bg-[#E1E7E8]/60 hover:text-[#172B3A]"
                 }`}
               >
-                {country === "all" ? t("allDestinations") : country}
+                {country === "all" ? t("allDestinations") : country} ({count})
+                {isPrimary && (
+                  <span className="ml-1 text-[10px] uppercase tracking-wider font-semibold opacity-90">
+                    • {locale === "bn" ? "প্রধান" : "Primary"}
+                  </span>
+                )}
               </button>
             );
           })}
@@ -147,17 +168,23 @@ export function HospitalsListClient({ hospitals }: HospitalsListClientProps) {
       </div>
 
       {/* Results Header */}
-      <div className="flex items-center justify-between text-xs text-[#647580]">
-        <div>
-          {locale === "bn" ? (
-            <>
-              মোট <span className="font-semibold text-[#172B3A]">{filteredHospitals.length}</span> টি যাচাইকৃত অংশীদার হাসপাতাল প্রদর্শিত হচ্ছে
-            </>
-          ) : (
-            <>
-              Showing <span className="font-semibold text-[#172B3A]">{filteredHospitals.length}</span> verified partner hospitals
-            </>
-          )}
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#647580]">
+        <div className="flex items-center gap-3">
+          <span>
+            {locale === "bn" ? (
+              <>
+                মোট <span className="font-semibold text-[#172B3A]">{filteredHospitals.length}</span> টি হাসপাতাল প্রদর্শিত হচ্ছে
+              </>
+            ) : (
+              <>
+                Showing <span className="font-semibold text-[#172B3A]">{filteredHospitals.length}</span> hospitals
+              </>
+            )}
+          </span>
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#147D78]/10 text-[#147D78] font-medium">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#147D78]" />
+            {locale === "bn" ? "নেটওয়ার্ক সম্প্রসারিত হচ্ছে" : "Network Growing"}
+          </span>
         </div>
         {(selectedCountry !== "all" || selectedSpecialty !== "all" || searchQuery) && (
           <button
@@ -233,11 +260,28 @@ export function HospitalsListClient({ hospitals }: HospitalsListClientProps) {
                 {/* Content */}
                 <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
                   <div className="space-y-2">
-                    <h3 className="text-lg font-bold text-[#172B3A] leading-snug group-hover:text-[#147D78] transition-colors">
-                      <Link href={`/${locale}/hospitals/${hospital.slug}`}>
-                        {name}
-                      </Link>
-                    </h3>
+                    <div className="flex items-start justify-between gap-2">
+                      <h3 className="text-lg font-bold text-[#172B3A] leading-snug group-hover:text-[#147D78] transition-colors">
+                        <Link href={`/${locale}/hospitals/${hospital.slug}`}>
+                          {name}
+                        </Link>
+                      </h3>
+                      <span
+                        className={`shrink-0 inline-block text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded border ${
+                          hospital.partnershipStatus === "proposed"
+                            ? "bg-amber-50 text-amber-800 border-amber-200"
+                            : "bg-emerald-50 text-emerald-800 border-emerald-200"
+                        }`}
+                      >
+                        {hospital.partnershipStatus === "proposed"
+                          ? locale === "bn"
+                            ? "অনবোর্ডিং চলছে"
+                            : "In Onboarding"
+                          : locale === "bn"
+                          ? "পার্টনার"
+                          : "Partner"}
+                      </span>
+                    </div>
 
                     <p className="text-xs text-[#647580] line-clamp-2 leading-relaxed">
                       {description}

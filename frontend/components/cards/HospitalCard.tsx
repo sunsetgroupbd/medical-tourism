@@ -43,11 +43,28 @@ export const HospitalCard: React.FC<HospitalCardProps> = ({
       {/* Hospital Details */}
       <div className="p-5 flex flex-col flex-1 justify-between">
         <div>
-          <h3 className="text-lg font-bold text-[#102D46] group-hover:text-[#147D78] transition-colors leading-snug">
-            <Link href={`/hospitals/${hospital.slug}`}>
-              {hospital.name}
-            </Link>
-          </h3>
+          <div className="flex items-start justify-between gap-2">
+            <h3 className="text-lg font-bold text-[#102D46] group-hover:text-[#147D78] transition-colors leading-snug">
+              <Link href={`/hospitals/${hospital.slug}`}>
+                {hospital.name}
+              </Link>
+            </h3>
+            <span
+              className={`shrink-0 inline-block text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded border ${
+                hospital.partnershipStatus === "proposed"
+                  ? "bg-amber-50 text-amber-800 border-amber-200"
+                  : "bg-emerald-50 text-emerald-800 border-emerald-200"
+              }`}
+            >
+              {hospital.partnershipStatus === "proposed"
+                ? isBn
+                  ? "অনবোর্ডিং চলছে"
+                  : "In Onboarding"
+                : isBn
+                ? "পার্টনার"
+                : "Partner"}
+            </span>
+          </div>
 
           <p className="mt-2 text-sm text-[#647580] leading-relaxed line-clamp-2">
             {description}

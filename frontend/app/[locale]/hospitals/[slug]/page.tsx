@@ -150,12 +150,29 @@ export default async function HospitalDetailsPage({
             {/* Information & Action Header */}
             <div className="lg:col-span-6 p-6 lg:p-10 flex flex-col justify-between space-y-6">
               <div className="space-y-4">
-                <div className="flex items-center space-x-2 text-xs font-semibold text-[#147D78] uppercase tracking-wider">
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                  </svg>
-                  <span>{city}, {country}</span>
+                <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-[#147D78] uppercase tracking-wider">
+                  <div className="flex items-center space-x-2">
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    <span>{city}, {country}</span>
+                  </div>
+                  <span
+                    className={`px-2 py-0.5 rounded border text-[10px] ${
+                      hospital.partnershipStatus === "proposed"
+                        ? "bg-amber-50 text-amber-800 border-amber-200"
+                        : "bg-emerald-50 text-emerald-800 border-emerald-200"
+                    }`}
+                  >
+                    {hospital.partnershipStatus === "proposed"
+                      ? locale === "bn"
+                        ? "অনবোর্ডিং চলছে"
+                        : "In Onboarding"
+                      : locale === "bn"
+                      ? "পার্টনার"
+                      : "Partner"}
+                  </span>
                 </div>
 
                 <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#172B3A] tracking-tight leading-tight">

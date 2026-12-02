@@ -17,9 +17,13 @@ export const FeaturedHospitalsSection: React.FC<{ locale: string }> = ({ locale 
       <div className="container-custom">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div>
-            <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#247A52] uppercase tracking-wider mb-2">
+            <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#147D78] uppercase tracking-wider mb-2">
               <ShieldCheck className="w-4 h-4" />
-              <span>Strict Verification Protocol</span>
+              <span>
+                {locale === "bn"
+                  ? "চীন-কেন্দ্রিক নেটওয়ার্ক • সম্প্রসারিত হচ্ছে"
+                  : "China-Led Network • Network Growing"}
+              </span>
             </div>
             <SectionHeading
               eyebrow={t("eyebrow")}

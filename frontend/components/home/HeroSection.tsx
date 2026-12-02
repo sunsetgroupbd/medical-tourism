@@ -90,7 +90,7 @@ export const HeroSection: React.FC = () => {
               {t("primaryCta")}
             </Button>
             <Button
-              href="/destinations"
+              href="/destinations/china"
               variant="outline"
               size="lg"
               className="text-white border-white/60 hover:bg-white/10 hover:text-white"
