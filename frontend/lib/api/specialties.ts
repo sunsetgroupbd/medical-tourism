@@ -2,7 +2,7 @@ import { Specialty } from "@/types";
 import { specialtiesData } from "@/mocks/data";
 
 /**
- * Fetch all medical specialties supported by Sun Breeze Healthcare
+ * Fetch all medical specialties supported by MediBridge Healthcare
  */
 export async function getSpecialties(): Promise<Specialty[]> {
   return specialtiesData;

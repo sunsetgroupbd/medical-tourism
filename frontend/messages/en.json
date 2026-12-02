@@ -1,6 +1,6 @@
 {
   "common": {
-    "brandName": "Sun Breeze Healthcare",
+    "brandName": "MediBridge Healthcare",
     "brandTagline": "International Medical Concierge",
     "sunsetGroup": "International Medical Concierge",
     "verifiedPartnerBadge": "Verified Partner",
@@ -12,7 +12,7 @@
     "getQuotation": "Request Quotation",
     "quoteOnRequest": "Contact us for quotation",
     "phone": "+880 1730 000000",
-    "email": "info@sunbreezehealthcare.com",
+    "email": "info@medibridgehealthcare.com",
     "operatingHours": "We're open 9am - 6pm",
     "whatsapp": "WhatsApp Consultation",
     "readMore": "Read More",
@@ -76,7 +76,7 @@
     "verifiedHospitalsCount": "Verified Hospitals",
     "viewDetails": "View Details & Hospitals",
     "requestCountryQuote": "Request Quotation",
-    "whyTravelWithUs": "Why Facilitate via Sun Breeze?",
+    "whyTravelWithUs": "Why Facilitate via MediBridge?",
     "whyTravelPoint1": "Direct institutional hospital liaison with no third-party markups",
     "whyTravelPoint2": "Expedited hospital visa invitation letter delivery within 24-48 hours",
     "whyTravelPoint3": "Dedicated airport-to-hospital transfers and full Bengali interpreter presence"
@@ -116,7 +116,7 @@
     "keyProcedures": "Key Procedures",
     "topDestinations": "Premier Destinations",
     "viewDepartmentDetails": "View Department & Hospitals",
-    "whyInternationalCare": "Why Seek Cross-Border Care through Sun Breeze?",
+    "whyInternationalCare": "Why Seek Cross-Border Care through MediBridge?",
     "whyPoint1": "Access to breakthrough medical technology (Robotic surgery, CAR-T cell therapy, CyberKnife)",
     "whyPoint2": "Multidisciplinary international tumor boards and expert second opinions",
     "whyPoint3": "Zero waiting lists and immediate surgical scheduling upon arrival",
@@ -181,11 +181,11 @@
     "doctorVerified": "Verified Specialist",
     "admissionProcess": "Patient Admission & Treatment Steps",
     "pricingNoticeTitle": "Pricing Transparency & Tariff Policy",
-    "pricingNoticeText": "All medical procedures and consultations are billed directly at official hospital tariff rates. Sun Breeze adds zero hidden coordination fees or markups.",
+    "pricingNoticeText": "All medical procedures and consultations are billed directly at official hospital tariff rates. MediBridge adds zero hidden coordination fees or markups.",
     "hospitalFaqTitle": "Frequently Asked Questions About this Facility",
     "hospitalFaqDesc": "Essential details regarding medical travel, visa invitation, and billing.",
     "tariffGuaranteeHeading": "Official Hospital Tariff Guarantee",
-    "tariffGuaranteeBody": "Sun Breeze Healthcare provides free medical coordination. You pay official hospital rates directly with zero agency markup.",
+    "tariffGuaranteeBody": "MediBridge Healthcare provides free medical coordination. You pay official hospital rates directly with zero agency markup.",
     "requestHospitalQuote": "Request Quotation & Admission at this Hospital",
     "quoteDescription": "Submit your diagnostic reports to receive preliminary surgeon recommendations, official cost estimations, and priority admission scheduling within 48 hours.",
     "requestCta": "Request a Free Case Review",
@@ -205,9 +205,9 @@
     "admissionWorkflowDesc": "Streamlined fast-track coordination from clinical review to hospital admission."
   },
   "whyChoose": {
-    "eyebrow": "WHY SUN BREEZE HEALTHCARE",
+    "eyebrow": "WHY MEDIBRIDGE HEALTHCARE",
     "title": "A Standard of Excellence in Cross-Border Care",
-    "description": "Sun Breeze Healthcare upholds rigorous institutional standards in international medical facilitation for Bangladeshi patients.",
+    "description": "MediBridge Healthcare upholds rigorous institutional standards in international medical facilitation for Bangladeshi patients.",
     "feature1Title": "Personalized Medical Coordination",
     "feature1Desc": "A dedicated healthcare manager guides you and your family through every medical decision, document, and appointment.",
     "feature2Title": "Verified Partner Network",
@@ -277,14 +277,14 @@
     "uploadFormats": "Supported: PDF, JPG, JPEG, PNG • Max 10MB per file",
     "uploadedFiles": "Selected Medical Documents",
     "removeFile": "Remove",
-    "consentText": "I confirm that the submitted medical information is accurate and authorize Sun Breeze Healthcare's clinical coordination team to share these records confidentially with accredited international partner hospitals for second opinions and cost estimation.",
+    "consentText": "I confirm that the submitted medical information is accurate and authorize MediBridge Healthcare's clinical coordination team to share these records confidentially with accredited international partner hospitals for second opinions and cost estimation.",
     "consentRequired": "You must confirm authorization for confidential clinical assessment.",
     "nameRequired": "Please enter patient's full name (at least 3 characters)",
     "phoneRequired": "Please enter a valid phone number (at least 8 digits)",
     "conditionRequired": "Please provide details regarding medical condition (at least 10 characters)",
     "submitBtn": "Submit Case for Review",
     "submittingBtn": "Submitting Encrypted Case...",
-    "privacyPledge": "Sun Breeze Healthcare adheres to international patient privacy benchmarks. Your health records are never commercialized.",
+    "privacyPledge": "MediBridge Healthcare adheres to international patient privacy benchmarks. Your health records are never commercialized.",
     "successTitle": "Case Review Request Registered",
     "successSubtitle": "Your clinical case has been successfully queued for specialist assessment.",
     "trackingIdLabel": "Your Official Tracking Reference ID",
@@ -371,7 +371,7 @@
   },
   "howItWorksPage": {
     "eyebrow": "TRANSPARENT 5-STEP JOURNEY",
-    "title": "How Sun Breeze Facilitates Your Treatment",
+    "title": "How MediBridge Facilitates Your Treatment",
     "subtitle": "A structured, ethical pathway from preliminary records review in Dhaka to hospital discharge and follow-up care upon returning home.",
     "checklistTitle": "Required Medical Documents Checklist",
     "checklistDesc": "Having these documents ready expedites preliminary specialist assessment within 24 to 48 hours.",
@@ -383,9 +383,9 @@
     "ctaDesc": "Submit your records today for a complimentary clinical review and direct hospital quotation."
   },
   "aboutPage": {
-    "eyebrow": "ABOUT SUN BREEZE HEALTHCARE",
+    "eyebrow": "ABOUT MEDIBRIDGE HEALTHCARE",
     "title": "Elevating Cross-Border Medical Coordination for Bangladesh",
-    "subtitle": "Founded on principles of clinical transparency, institutional trust, and patient-first advocacy, Sun Breeze Healthcare connects patients with accredited tertiary institutions across Asia and Europe.",
+    "subtitle": "Founded on principles of clinical transparency, institutional trust, and patient-first advocacy, MediBridge Healthcare connects patients with accredited tertiary institutions across Asia and Europe.",
     "missionTitle": "Our Mission",
     "missionDesc": "To eliminate the friction, uncertainty, and inflated expenses often experienced by Bangladeshi families seeking specialized medical care abroad.",
     "visionTitle": "Our Commitment to Patients",
@@ -399,7 +399,7 @@
   },
   "contactPage": {
     "eyebrow": "DIRECT PATIENT COORDINATION DESK",
-    "title": "Contact Sun Breeze Healthcare",
+    "title": "Contact MediBridge Healthcare",
     "subtitle": "Visit our patient coordination desk in Gulshan-2, Dhaka, or connect with our senior medical advisors via phone, WhatsApp, or email.",
     "officeTitle": "Dhaka Patient Concierge Office",
     "officeAddress": "Gulshan Center, Road 11, Gulshan-2, Dhaka-1212, Bangladesh",
@@ -408,7 +408,7 @@
     "hotlineTitle": "Direct Hotlines",
     "hotline": "+880 1730 000000 / +880 1711 000000",
     "emailTitle": "Email Inquiries",
-    "email": "inquiry@sunbreezehealthcare.com",
+    "email": "inquiry@medibridgehealthcare.com",
     "whatsappTitle": "WhatsApp Consultation",
     "whatsappDesc": "Chat directly with a patient care manager for immediate record assessment.",
     "formTitle": "Send an Inquiry or Schedule a Visit",
@@ -422,13 +422,13 @@
   },
   "legalPage": {
     "privacyTitle": "Privacy Policy & Clinical Data Protection",
-    "privacySubtitle": "How Sun Breeze Healthcare safeguards your sensitive health records, diagnostic imaging, and personal identification data.",
+    "privacySubtitle": "How MediBridge Healthcare safeguards your sensitive health records, diagnostic imaging, and personal identification data.",
     "termsTitle": "Terms & Conditions of Medical Facilitation",
     "termsSubtitle": "Legal terms, facilitation scope, hospital liability boundaries, and patient commitments.",
     "lastUpdated": "Last Updated: November 2026"
   },
   "footer": {
-    "aboutText": "Sun Breeze Healthcare connects Bangladeshi patients with verified hospitals and medical specialists across Asia and Europe.",
+    "aboutText": "MediBridge Healthcare connects Bangladeshi patients with verified hospitals and medical specialists across Asia and Europe.",
     "destinationsTitle": "Destinations",
     "specialtiesTitle": "Specialties",
     "resourcesTitle": "Patient Resources",
@@ -436,6 +436,6 @@
     "headOffice": "Gulshan Center, Road 11, Gulshan-2, Dhaka-1212, Bangladesh",
     "privacy": "Privacy Policy",
     "terms": "Terms & Conditions",
-    "copyright": "Sun Breeze Healthcare. All rights reserved."
+    "copyright": "MediBridge Healthcare. All rights reserved."
   }
 }

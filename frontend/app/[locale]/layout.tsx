@@ -8,7 +8,7 @@ import { Footer } from "@/components/common/Footer";
 import "../globals.css";
 
 export const metadata: Metadata = {
-  title: "Sun Breeze Healthcare | International Medical Tourism Concierge",
+  title: "MediBridge Healthcare | International Medical Tourism Concierge",
   description:
     "Connecting Bangladeshi patients with verified partner hospitals and world-class specialists in China, Thailand, Malaysia, Singapore, Turkey, and India.",
   icons: {

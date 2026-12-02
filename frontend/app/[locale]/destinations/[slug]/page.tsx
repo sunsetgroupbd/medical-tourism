@@ -47,7 +47,7 @@ export async function generateMetadata({
 
   if (!destination) {
     return {
-      title: "Destination Not Found | Sun Breeze Healthcare",
+      title: "Destination Not Found | MediBridge Healthcare",
     };
   }
 
@@ -56,8 +56,8 @@ export async function generateMetadata({
 
   return {
     title: isBn
-      ? `${name} চিকিৎসা পর্যটন ও হাসপাতাল তালিকা | সান ব্রিজ হেলথকেয়ার`
-      : `${name} Medical Travel & Verified Hospitals | Sun Breeze Healthcare`,
+      ? `${name} চিকিৎসা পর্যটন ও হাসপাতাল তালিকা | মেডিব্রিজ হেলথকেয়ার`
+      : `${name} Medical Travel & Verified Hospitals | MediBridge Healthcare`,
     description: isBn ? destination.summaryBn : destination.summary,
   };
 }
@@ -310,7 +310,7 @@ export default async function DestinationDetailPage({
         <section className="bg-[#102D46] text-white rounded-lg p-8 md:p-12 border border-[#183F5B] text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#183F5B] text-xs font-semibold text-emerald-300 uppercase tracking-wider">
             <ShieldCheck className="w-4 h-4 text-emerald-400" />
-            <span>SUN BREEZE MEDICAL CONCIERGE</span>
+            <span>MEDIBRIDGE MEDICAL CONCIERGE</span>
           </div>
 
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white">

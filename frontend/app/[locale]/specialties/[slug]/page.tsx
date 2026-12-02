@@ -52,7 +52,7 @@ export async function generateMetadata({
 
   if (!specialty) {
     return {
-      title: "Specialty Not Found | Sun Breeze Healthcare",
+      title: "Specialty Not Found | MediBridge Healthcare",
     };
   }
 
@@ -61,8 +61,8 @@ export async function generateMetadata({
 
   return {
     title: isBn
-      ? `${name} উন্নত চিকিৎসা ও হাসপাতাল তালিকা | সান ব্রিজ হেলথকেয়ার`
-      : `${name} Advanced Treatment & Partner Hospitals | Sun Breeze Healthcare`,
+      ? `${name} উন্নত চিকিৎসা ও হাসপাতাল তালিকা | মেডিব্রিজ হেলথকেয়ার`
+      : `${name} Advanced Treatment & Partner Hospitals | MediBridge Healthcare`,
     description: isBn ? specialty.summaryBn : specialty.summary,
   };
 }
@@ -320,7 +320,7 @@ export default async function SpecialtyDetailPage({
         <section className="bg-[#102D46] text-white rounded-lg p-8 md:p-12 border border-[#183F5B] text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#183F5B] text-xs font-semibold text-emerald-300 uppercase tracking-wider">
             <ShieldCheck className="w-4 h-4 text-emerald-400" />
-            <span>SUN BREEZE CLINICAL LIAISON</span>
+            <span>MEDIBRIDGE CLINICAL LIAISON</span>
           </div>
 
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white">

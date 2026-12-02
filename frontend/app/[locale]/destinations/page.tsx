@@ -16,8 +16,8 @@ export async function generateMetadata({
   const isBn = locale === "bn";
   return {
     title: isBn
-      ? "আন্তর্জাতিক চিকিৎসা গন্তব্যসমূহ | সান ব্রিজ হেলথকেয়ার"
-      : "International Healthcare Destinations | Sun Breeze Healthcare",
+      ? "আন্তর্জাতিক চিকিৎসা গন্তব্যসমূহ | মেডিব্রিজ হেলথকেয়ার"
+      : "International Healthcare Destinations | MediBridge Healthcare",
     description: isBn
       ? "চীন, থাইল্যান্ড, মালয়েশিয়া, সিঙ্গাপুর, তুরস্ক ও ভারতের শীর্ষ অ্যাক্রিডিটেড হাসপাতাল।"
       : "Explore verified partner hospitals across China, Thailand, Malaysia, Singapore, Turkey, and India.",
@@ -69,7 +69,7 @@ export default async function DestinationsPage({
         <DestinationsListClient destinations={destinations} locale={locale} />
       </section>
 
-      {/* Why Facilitate with Sun Breeze Banner */}
+      {/* Why Facilitate with MediBridge Banner */}
       <section className="container-custom mt-16">
         <div className="bg-[#102D46] text-white rounded-lg p-8 md:p-10 border border-[#183F5B]">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">

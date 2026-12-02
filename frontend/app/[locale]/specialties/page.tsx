@@ -16,8 +16,8 @@ export async function generateMetadata({
   const isBn = locale === "bn";
   return {
     title: isBn
-      ? "বিশেষায়িত চিকিৎসা বিভাগসমূহ | সান ব্রিজ হেলথকেয়ার"
-      : "Medical Specialties & Advanced Surgery | Sun Breeze Healthcare",
+      ? "বিশেষায়িত চিকিৎসা বিভাগসমূহ | মেডিব্রিজ হেলথকেয়ার"
+      : "Medical Specialties & Advanced Surgery | MediBridge Healthcare",
     description: isBn
       ? "হৃদরোগ, ক্যান্সার, কিডনি ও লিভার ট্রান্সপ্ল্যান্ট, নিউরোসার্জারি, অর্থোপেডিকস এবং আইভিএফ চিকিৎসার শীর্ষ আন্তর্জাতিক সেন্টার।"
       : "Comprehensive medical specialties connecting Bangladeshi patients with apex tertiary hospitals across Asia and Europe.",

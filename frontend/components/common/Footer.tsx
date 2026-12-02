@@ -56,7 +56,7 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-2 space-y-4">
             <div className="flex flex-col">
               <span className="text-2xl font-bold tracking-tight text-white">
-                SUN BREEZE HEALTHCARE
+                MEDIBRIDGE HEALTHCARE
               </span>
               <span className="text-xs text-white/70 tracking-widest uppercase mt-0.5 font-semibold">
                 INTERNATIONAL MEDICAL CONCIERGE

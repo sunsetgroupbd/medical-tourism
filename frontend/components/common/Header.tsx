@@ -61,11 +61,11 @@ export const Header: React.FC = () => {
               <span className="font-mono">+880 1730 000000</span>
             </a>
             <a
-              href="mailto:info@sunbreezehealthcare.com"
+              href="mailto:info@medibridgehealthcare.com"
               className="flex items-center gap-1.5 hover:text-white transition-colors"
             >
               <Mail className="w-3.5 h-3.5 text-[#147D78]" />
-              <span>info@sunbreezehealthcare.com</span>
+              <span>info@medibridgehealthcare.com</span>
             </a>
             <span className="flex items-center gap-1.5 text-white/80">
               <Clock className="w-3.5 h-3.5 text-[#147D78]" />
@@ -77,7 +77,7 @@ export const Header: React.FC = () => {
 
       {/* Main Header Navigation: Spacious, uncluttered luxury layout */}
       <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
-        {/* Brand Logo with Wave/Sun Breeze Emblem */}
+        {/* Brand Logo with Wave/MediBridge Emblem */}
         <Link href="/" className="flex items-center gap-3 group select-none shrink-0">
           <div className="w-10 h-10 rounded-full border-2 border-[#147D78] flex items-center justify-center p-1 bg-white shrink-0">
             <svg viewBox="0 0 40 40" fill="none" className="w-full h-full text-[#147D78]">
@@ -88,7 +88,7 @@ export const Header: React.FC = () => {
           </div>
           <div className="flex flex-col">
             <span className="text-xl md:text-2xl font-bold tracking-tight text-[#102D46] group-hover:text-[#183F5B] transition-colors leading-none">
-              Sun Breeze
+              MediBridge
             </span>
             <span className="text-[10px] uppercase tracking-widest font-semibold text-[#647580] mt-0.5">
               HEALTHCARE

@@ -17,7 +17,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "hospitalsPage" });
 
   return {
-    title: `${t("title")} | Sun Breeze Healthcare`,
+    title: `${t("title")} | MediBridge Healthcare`,
     description: t("subtitle"),
   };
 }

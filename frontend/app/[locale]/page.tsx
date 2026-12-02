@@ -36,7 +36,7 @@ export default async function HomePage({
       {/* 5. Medical Specialties Preview */}
       <SpecialtiesSection locale={locale} />
 
-      {/* 6. Why Choose Sun Breeze Healthcare (Editorial) */}
+      {/* 6. Why Choose MediBridge Healthcare (Editorial) */}
       <WhyChooseSection />
 
       {/* 7. Verified Partner Hospitals (Strict verification filtering) */}

@@ -16,7 +16,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "legalPage" });
 
   return {
-    title: `${t("privacyTitle")} | Sun Breeze Healthcare`,
+    title: `${t("privacyTitle")} | MediBridge Healthcare`,
     description: t("privacySubtitle"),
   };
 }
@@ -46,7 +46,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
               1. Confidentiality of Health Records & Clinical Data
             </h2>
             <p className="text-xs text-[#647580] leading-relaxed">
-              Sun Breeze Healthcare enforces strict institutional confidentiality standards regarding all patient medical histories, diagnostic laboratory reports, biopsy findings, radiological imaging, and doctor consultations. Your records are transmitted over 256-bit encrypted channels and stored strictly for medical evaluation purposes.
+              MediBridge Healthcare enforces strict institutional confidentiality standards regarding all patient medical histories, diagnostic laboratory reports, biopsy findings, radiological imaging, and doctor consultations. Your records are transmitted over 256-bit encrypted channels and stored strictly for medical evaluation purposes.
             </p>
           </section>
 
@@ -73,7 +73,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
               4. Patient Rights & Record Deletion
             </h2>
             <p className="text-xs text-[#647580] leading-relaxed">
-              Patients and designated legal guardians retain full rights to request verification, digital export, or permanent deletion of their archived diagnostic files at any point by contacting our Data Protection Officer at <span className="font-mono text-[#102D46]">privacy@sunbreezehealthcare.com</span>.
+              Patients and designated legal guardians retain full rights to request verification, digital export, or permanent deletion of their archived diagnostic files at any point by contacting our Data Protection Officer at <span className="font-mono text-[#102D46]">privacy@medibridgehealthcare.com</span>.
             </p>
           </section>
         </div>

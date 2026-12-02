@@ -10,15 +10,15 @@ import { CheckCircle2 } from "lucide-react";
 const HERO_IMAGES = [
   {
     src: "https://images.unsplash.com/photo-1504813184591-01572f98c85f?auto=format&fit=crop&w=2400&q=90",
-    alt: "Sun Breeze Healthcare - International Specialist Care Coordination",
+    alt: "MediBridge Healthcare - International Specialist Care Coordination",
   },
   {
     src: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=2400&q=90",
-    alt: "Sun Breeze Healthcare - International Patient Care Center",
+    alt: "MediBridge Healthcare - International Patient Care Center",
   },
   {
     src: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=2400&q=90",
-    alt: "Sun Breeze Healthcare - Accredited International Tertiary Medical Center",
+    alt: "MediBridge Healthcare - Accredited International Tertiary Medical Center",
   },
 ];
 

@@ -16,7 +16,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "legalPage" });
 
   return {
-    title: `${t("termsTitle")} | Sun Breeze Healthcare`,
+    title: `${t("termsTitle")} | MediBridge Healthcare`,
     description: t("termsSubtitle"),
   };
 }
@@ -46,7 +46,7 @@ export default async function TermsPage({ params }: TermsPageProps) {
               1. Nature of Medical Tourism Facilitation
             </h2>
             <p className="text-xs text-[#647580] leading-relaxed">
-              Sun Breeze Healthcare functions as an independent, institutional healthcare concierge and patient facilitation agency based in Bangladesh. We facilitate cross-border hospital introductions, preliminary clinical evaluations, medical visa invitation letters, and travel logistics. We are not a licensed hospital; all clinical diagnoses, invasive surgeries, and pharmaceutical treatments are rendered solely by accredited partner tertiary hospitals.
+              MediBridge Healthcare functions as an independent, institutional healthcare concierge and patient facilitation agency based in Bangladesh. We facilitate cross-border hospital introductions, preliminary clinical evaluations, medical visa invitation letters, and travel logistics. We are not a licensed hospital; all clinical diagnoses, invasive surgeries, and pharmaceutical treatments are rendered solely by accredited partner tertiary hospitals.
             </p>
           </section>
 
@@ -55,7 +55,7 @@ export default async function TermsPage({ params }: TermsPageProps) {
               2. Transparent Hospital Billing Policy (Zero Agency Markup)
             </h2>
             <p className="text-xs text-[#647580] leading-relaxed">
-              Patients pay medical costs directly to the treating international hospital at official hospital tariff rates. Sun Breeze Healthcare does not inflate treatment fees, add hidden surcharges, or deduct markups from hospital invoices.
+              Patients pay medical costs directly to the treating international hospital at official hospital tariff rates. MediBridge Healthcare does not inflate treatment fees, add hidden surcharges, or deduct markups from hospital invoices.
             </p>
           </section>
 

@@ -66,7 +66,7 @@ export const allHospitalsRaw: Hospital[] = [
     ],
     faq: [
       { q: "Does Bumrungrad provide Halal food for patients and family?", qBn: "হাসপাতালে কি হালাল খাবারের ব্যবস্থা আছে?", a: "Yes. In-house culinary services are strictly certified Halal, catering to diverse international dietary requirements.", aBn: "হ্যাঁ, হাসপাতালে রোগীদের ও পরিবারের জন্য আন্তর্জাতিক মানের হালাল সার্টিফাইড ক্যাটারিং ব্যবস্থা রয়েছে।" },
-      { q: "Is translation support provided during doctor consultations?", qBn: "ডাক্তারের সাথে সাক্ষাতের সময় কি বাংলা অনুবাদক থাকেন?", a: "Yes. Sun Breeze coordinates full-time Bengali translators to accompany patients for consultations and tests.", aBn: "হ্যাঁ, সান ব্রিজের ব্যবস্থাপনায় ডাক্তারের পরামর্শ ও পরীক্ষার সময় বাংলাভাষী সমন্বয়কারী সার্বক্ষণিক উপস্থিত থাকেন।" },
+      { q: "Is translation support provided during doctor consultations?", qBn: "ডাক্তারের সাথে সাক্ষাতের সময় কি বাংলা অনুবাদক থাকেন?", a: "Yes. MediBridge coordinates full-time Bengali translators to accompany patients for consultations and tests.", aBn: "হ্যাঁ, মেডিব্রিজের ব্যবস্থাপনায় ডাক্তারের পরামর্শ ও পরীক্ষার সময় বাংলাভাষী সমন্বয়কারী সার্বক্ষণিক উপস্থিত থাকেন।" },
     ],
   },
   {
@@ -341,7 +341,7 @@ export const allHospitalsRaw: Hospital[] = [
       { step: 3, title: "Beijing Admission & T-Cell Harvest", titleBn: "ভর্তি ও সেল কালেকশন", desc: "Patient admission and initiation of specialized protocols.", descBn: "হাসপাতালে ভর্তি এবং প্রয়োজনীয় সেলুলার প্রোটোকল শুরু।" },
     ],
     faq: [
-      { q: "Is language a barrier during treatment in China?", qBn: "চীনে চিকিৎসায় ভাষার কি কোনো সমস্যা হয়?", a: "No. Sun Breeze assigns dedicated bilingual medical coordinators who accompany patients throughout their hospital stay.", aBn: "না। সান ব্রিজের নিজস্ব পেশাদার অনুবাদক সার্বক্ষণিক আপনার সাথে হাসপাতালে উপস্থিত থাকেন।" },
+      { q: "Is language a barrier during treatment in China?", qBn: "চীনে চিকিৎসায় ভাষার কি কোনো সমস্যা হয়?", a: "No. MediBridge assigns dedicated bilingual medical coordinators who accompany patients throughout their hospital stay.", aBn: "না। মেডিব্রিজের নিজস্ব পেশাদার অনুবাদক সার্বক্ষণিক আপনার সাথে হাসপাতালে উপস্থিত থাকেন।" },
     ],
   },
   {
@@ -504,8 +504,8 @@ export const destinationsData: Destination[] = [
     heroImage: "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1920&q=85",
     summary: "Pioneering cellular immunotherapy, advanced oncology protocols, and precision surgery at top national medical institutes.",
     summaryBn: "অত্যাধুনিক সেলুলার ইমিউনোথেরাপি, উন্নত অনকোলজি প্রোটোকল ও প্রেসিশন সার্জারির জন্য চীনের শীর্ষ জাতীয় মেডিকেল সেন্টার।",
-    fullOverview: "China has emerged as a global superpower in specialized biomedical technology, precision robotic surgery, and advanced cellular therapies (including CAR-T cell immunotherapy and targeted oncological protocols). Apex academic medical institutes in Beijing and Shanghai collaborate with Sun Breeze Healthcare to provide direct international patient pathways with verified clinical outcomes.",
-    fullOverviewBn: "চীন বর্তমানে বিশেষায়িত বায়োমেডিকেল প্রযুক্তি, নির্ভুল রোবোটিক সার্জারি এবং আধুনিক সেলুলার থেরাপিতে (বিশেষ করে CAR-T সেল ইমিউনোথেরাপি ও অনকোলজি) বিশ্বের শীর্ষতম গন্তব্যগুলোর অন্যতম। বেইজিং ও সাংহাইয়ের শীর্ষ জাতীয় অ্যাকাডেমিক হাসপাতালগুলোর সাথে সান ব্রিজ হেলথকেয়ার বাংলাদেশি রোগীদের সরাসরি ও স্বচ্ছ সমন্বয় নিশ্চিত করে।",
+    fullOverview: "China has emerged as a global superpower in specialized biomedical technology, precision robotic surgery, and advanced cellular therapies (including CAR-T cell immunotherapy and targeted oncological protocols). Apex academic medical institutes in Beijing and Shanghai collaborate with MediBridge Healthcare to provide direct international patient pathways with verified clinical outcomes.",
+    fullOverviewBn: "চীন বর্তমানে বিশেষায়িত বায়োমেডিকেল প্রযুক্তি, নির্ভুল রোবোটিক সার্জারি এবং আধুনিক সেলুলার থেরাপিতে (বিশেষ করে CAR-T সেল ইমিউনোথেরাপি ও অনকোলজি) বিশ্বের শীর্ষতম গন্তব্যগুলোর অন্যতম। বেইজিং ও সাংহাইয়ের শীর্ষ জাতীয় অ্যাকাডেমিক হাসপাতালগুলোর সাথে মেডিব্রিজ হেলথকেয়ার বাংলাদেশি রোগীদের সরাসরি ও স্বচ্ছ সমন্বয় নিশ্চিত করে।",
     popularSpecialties: ["Cancer Treatment", "Cellular Immunotherapy", "Complex Spine Surgery", "Organ Transplant"],
     popularSpecialtiesBn: ["ক্যান্সার চিকিৎসা", "সেলুলার ইমিউনোথেরাপি", "জটিল স্পাইন সার্জারি", "অঙ্গ প্রতিস্থাপন"],
     flightDurationFromDhaka: "4h 30m Direct",
@@ -535,8 +535,8 @@ export const destinationsData: Destination[] = [
       {
         title: "Official Hospital Invitation",
         titleBn: "অফিশিয়াল মেডিকেল ইনভাইটেশন লেটার",
-        desc: "An authorized invitation from the host hospital is required for medical visa endorsement. Sun Breeze issues this within 48 hours.",
-        descBn: "মেডিকেল ভিসার জন্য সংশ্লিষ্ট হাসপাতালের অনুমোদিত ইনভাইটেশন লেটার প্রয়োজন, যা সান ব্রিজ ৪৮ ঘণ্টার মধ্যে নিশ্চিত করে।",
+        desc: "An authorized invitation from the host hospital is required for medical visa endorsement. MediBridge issues this within 48 hours.",
+        descBn: "মেডিকেল ভিসার জন্য সংশ্লিষ্ট হাসপাতালের অনুমোদিত ইনভাইটেশন লেটার প্রয়োজন, যা মেডিব্রিজ ৪৮ ঘণ্টার মধ্যে নিশ্চিত করে।",
       },
       {
         title: "Dedicated Translation Service",
@@ -697,7 +697,7 @@ export const destinationsData: Destination[] = [
       {
         title: "Medical Record Readiness",
         titleBn: "সম্পূর্ণ মেডিকেল রেকর্ডের প্রস্তুতি",
-        desc: "Singapore specialists require complete histopathology and imaging slides; Sun Breeze coordinates advance digital transfers.",
+        desc: "Singapore specialists require complete histopathology and imaging slides; MediBridge coordinates advance digital transfers.",
         descBn: "সিঙ্গাপুরের চিকিৎসকদের জন্য পূর্ববর্তী হিস্টোপ্যাথলজি ও ইমেজিং রিপোর্ট ডিজিটাল মাধ্যমে আগেই পৌঁছে দেওয়া হয়।",
       },
     ],
@@ -795,8 +795,8 @@ export const destinationsData: Destination[] = [
       {
         title: "Medical Visa (MED) Requirement",
         titleBn: "মেডিকেল ভিসা (MED) পরামর্শ",
-        desc: "All hospital treatment in India requires a valid Medical Visa (not a Tourist Visa). Sun Breeze provides the official Hospital Visa Invitation within 24 hours.",
-        descBn: "চিকিৎসার জন্য ট্যুরিস্ট ভিসার পরিবর্তে মেডিকেল ভিসা বাধ্যতামূলক। সান ব্রিজ ২৪ ঘণ্টায় হাসপাতাল ভিসা লেটার সরবরাহ করে।",
+        desc: "All hospital treatment in India requires a valid Medical Visa (not a Tourist Visa). MediBridge provides the official Hospital Visa Invitation within 24 hours.",
+        descBn: "চিকিৎসার জন্য ট্যুরিস্ট ভিসার পরিবর্তে মেডিকেল ভিসা বাধ্যতামূলক। মেডিব্রিজ ২৪ ঘণ্টায় হাসপাতাল ভিসা লেটার সরবরাহ করে।",
       },
       {
         title: "Multiple Attendant Coordination",
@@ -823,8 +823,8 @@ export const specialtiesData: Specialty[] = [
     iconName: "HeartPulse",
     summary: "Complex adult & pediatric cardiac surgery, TAVI, minimally invasive bypass, and electrophysiology.",
     summaryBn: "জটিল অ্যাডাল্ট ও পেডিয়াট্রিক কার্ডিয়াক সার্জারি, TAVI, মিনিমালি ইনভেসিভ বাইপাস এবং ইলেক্ট্রোফিজিওলজি।",
-    fullDescription: "Sun Breeze connects cardiac patients with apex cardiothoracic surgery centers in Thailand, India, and Malaysia. From beating-heart arterial CABG to transcatheter aortic valve implantation (TAVI) and complex pediatric congenital heart repairs, our partner hospitals operate dedicated hybrid operating theaters led by world-class surgeons.",
-    fullDescriptionBn: "সান ব্রিজ হেলথকেয়ার হৃদরোগীদের থাইল্যান্ড, ভারত এবং মালয়েশিয়ার শীর্ষ কার্ডিওথোরাসিক সার্জারি সেন্টারের সাথে সমন্বয় করে। বিটিং হার্ট মিনিমালি ইনভেসিভ বাইপাস (CABG), কাটাছেঁড়া ছাড়া ভালভ প্রতিস্থাপন (TAVI) এবং জন্মগত জটিল পেডিয়াট্রিক কার্ডিয়াক সার্জারিতে আমাদের পার্টনার হাসপাতালগুলো আন্তর্জাতিকভাবে স্বীকৃত।",
+    fullDescription: "MediBridge connects cardiac patients with apex cardiothoracic surgery centers in Thailand, India, and Malaysia. From beating-heart arterial CABG to transcatheter aortic valve implantation (TAVI) and complex pediatric congenital heart repairs, our partner hospitals operate dedicated hybrid operating theaters led by world-class surgeons.",
+    fullDescriptionBn: "মেডিব্রিজ হেলথকেয়ার হৃদরোগীদের থাইল্যান্ড, ভারত এবং মালয়েশিয়ার শীর্ষ কার্ডিওথোরাসিক সার্জারি সেন্টারের সাথে সমন্বয় করে। বিটিং হার্ট মিনিমালি ইনভেসিভ বাইপাস (CABG), কাটাছেঁড়া ছাড়া ভালভ প্রতিস্থাপন (TAVI) এবং জন্মগত জটিল পেডিয়াট্রিক কার্ডিয়াক সার্জারিতে আমাদের পার্টনার হাসপাতালগুলো আন্তর্জাতিকভাবে স্বীকৃত।",
     heroImage: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1920&q=85",
     keyProcedures: ["CABG (Coronary Bypass)", "TAVI / TAVR Valve Replacement", "Pediatric Heart Surgery", "Complex Angioplasty & Stenting"],
     topCountries: [
@@ -888,7 +888,7 @@ export const specialtiesData: Specialty[] = [
       {
         q: "Is it safe for heart patients to fly to Bangkok, Delhi, or Kuala Lumpur?",
         qBn: "হৃদরোগীদের বিমানে ভ্রমণ করা কি নিরাপদ?",
-        a: "Yes, for stable patients. If the patient is unstable, Sun Breeze coordinates airline medical clearances and commercial stretcher escorts.",
+        a: "Yes, for stable patients. If the patient is unstable, MediBridge coordinates airline medical clearances and commercial stretcher escorts.",
         aBn: "স্টেবল রোগীদের জন্য সরাসরি ফ্লাইটে ভ্রমণ নিরাপদ। প্রয়োজনে এয়ারলাইন মেডিকেল ক্লিয়ারেন্স ও ডাক্তার এয়ারপোর্ট এস্কর্ট নিশ্চিত করা হয়।",
       },
     ],
@@ -902,7 +902,7 @@ export const specialtiesData: Specialty[] = [
     summary: "Precision targeted oncology, CyberKnife radiotherapy, immunotherapy, and bone marrow transplants.",
     summaryBn: "প্রেসিশন টার্গেটেড থেরাপি, সাইবার-নাইফ রেডিওথেরাপি, ইমিউনোথেরাপি এবং বোন ম্যারো ট্রান্সপ্ল্যান্ট।",
     fullDescription: "From early precision molecular diagnostics to tertiary cellular therapies, our partner hospitals in Singapore, Turkey, China, and India provide access to multidisciplinary tumor boards, next-generation genomic sequencing, non-invasive CyberKnife radiotherapy, and autologous/allogeneic bone marrow transplantation.",
-    fullDescriptionBn: "সিঙ্গাপুর, তুরস্ক, চীন ও ভারতের শীর্ষ ক্যান্সার ইনস্টিটিউটগুলোর সাথে সমন্বয়ের মাধ্যমে সান ব্রিজ সর্বাধুনিক প্রেসিশন অনকোলজি, সাইবার-নাইফ রেডিওথেরাপি, টার্গেটেড ইমিউনোথেরাপি এবং বোন ম্যারো ট্রান্সপ্ল্যান্ট সেবা নিশ্চিত করে।",
+    fullDescriptionBn: "সিঙ্গাপুর, তুরস্ক, চীন ও ভারতের শীর্ষ ক্যান্সার ইনস্টিটিউটগুলোর সাথে সমন্বয়ের মাধ্যমে মেডিব্রিজ সর্বাধুনিক প্রেসিশন অনকোলজি, সাইবার-নাইফ রেডিওথেরাপি, টার্গেটেড ইমিউনোথেরাপি এবং বোন ম্যারো ট্রান্সপ্ল্যান্ট সেবা নিশ্চিত করে।",
     heroImage: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1920&q=85",
     keyProcedures: ["CyberKnife & Gamma Knife", "CAR-T Cell Therapy", "Bone Marrow Transplant (BMT)", "Robotic Surgical Oncology"],
     topCountries: [
@@ -959,8 +959,8 @@ export const specialtiesData: Specialty[] = [
     ],
     specialtyFaq: [
       {
-        q: "Can Sun Breeze help me get a second opinion on my biopsy?",
-        qBn: "সান ব্রিজ কি আমার বায়োপসি রিপোর্টের ২য় মতামত পেতে সাহায্য করবে?",
+        q: "Can MediBridge help me get a second opinion on my biopsy?",
+        qBn: "মেডিব্রিজ কি আমার বায়োপসি রিপোর্টের ২য় মতামত পেতে সাহায্য করবে?",
         a: "Yes. Our partner academic medical centers can digitally review or physically re-stain biopsy blocks prior to travel.",
         aBn: "হ্যাঁ। ভ্রমণের আগেই আমাদের আন্তর্জাতিক পার্টনার অনকোলজিস্টরা রিপোর্ট ও স্লাইড রিভিউ করে মতামত দেন।",
       },
@@ -980,8 +980,8 @@ export const specialtiesData: Specialty[] = [
     iconName: "Activity",
     summary: "Comprehensive renal medicine, living donor kidney transplantation, and advanced dialysis protocols.",
     summaryBn: "উন্নত রেনাল মেডিসিন, লিভিং ডোনার কিডনি ট্রান্সপ্ল্যান্টেশন এবং সার্বক্ষণিক নেফ্রোলজি কেয়ার।",
-    fullDescription: "End-stage renal disease (ESRD) requires precise clinical expertise. Sun Breeze coordinates kidney transplants in accredited medical apex institutes in India, Singapore, and Thailand under strict legal and ethical living related donor compliance, alongside laparoscopic donor nephrectomy and advanced immunosuppression.",
-    fullDescriptionBn: "কিডনি অকার্যকারিতা ও জটিল নেফ্রোলজিক্যাল রোগে সান ব্রিজ ভারত, সিঙ্গাপুর এবং থাইল্যান্ডের অনুমোদিত হাসপাতালে লিভিং ডোনার কিডনি ট্রান্সপ্ল্যান্টেশন এবং ল্যাপারোস্কোপিক নেফ্রেক্টমি সমন্বয় করে।",
+    fullDescription: "End-stage renal disease (ESRD) requires precise clinical expertise. MediBridge coordinates kidney transplants in accredited medical apex institutes in India, Singapore, and Thailand under strict legal and ethical living related donor compliance, alongside laparoscopic donor nephrectomy and advanced immunosuppression.",
+    fullDescriptionBn: "কিডনি অকার্যকারিতা ও জটিল নেফ্রোলজিক্যাল রোগে মেডিব্রিজ ভারত, সিঙ্গাপুর এবং থাইল্যান্ডের অনুমোদিত হাসপাতালে লিভিং ডোনার কিডনি ট্রান্সপ্ল্যান্টেশন এবং ল্যাপারোস্কোপিক নেফ্রেক্টমি সমন্বয় করে।",
     heroImage: "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1920&q=85",
     keyProcedures: ["Living Donor Kidney Transplant", "ABO-Incompatible Transplant", "Laparoscopic Donor Nephrectomy", "AV Fistula & Dialysis Care"],
     topCountries: [
@@ -1039,7 +1039,7 @@ export const specialtiesData: Specialty[] = [
         q: "What is the legal clearance process for transplants abroad?",
         qBn: "বিদেশে ট্রান্সপ্ল্যান্টের সরকারি অনুমোদন প্রক্রিয়া কী?",
         a: "The host hospital's Authorization Committee reviews legal relationship documents prior to approving surgery.",
-        aBn: "হাসপাতালের অফিশিয়াল অথরাইজেশন কমিটি কাগজপত্র যাচাই করে অনুমোদন দেয়, যেখানে সান ব্রিজ পূর্ণ সহায়তা করে।",
+        aBn: "হাসপাতালের অফিশিয়াল অথরাইজেশন কমিটি কাগজপত্র যাচাই করে অনুমোদন দেয়, যেখানে মেডিব্রিজ পূর্ণ সহায়তা করে।",
       },
     ],
   },
@@ -1112,8 +1112,8 @@ export const specialtiesData: Specialty[] = [
     iconName: "Bone",
     summary: "Robotic total knee and hip replacements, complex revision arthroplasty, and sports medicine.",
     summaryBn: "রোবোটিক টোটাল নী ও হিপ রিপ্লেসমেন্ট, জটিল রিভিশন আর্থ্রোপ্লাস্টি এবং স্পোর্টস মেডিসিন।",
-    fullDescription: "Mobility is life. Sun Breeze connects patients experiencing severe osteoarthritis, joint degeneration, or complex revision failures with robotic joint centers in Thailand, Malaysia, and India featuring MAKO and ROSA robotic arms for implant longevity and 24-hour post-op ambulation.",
-    fullDescriptionBn: "হাঁটুর ক্ষয়রোগ ও কোমরের জয়েন্ট ব্যথায় সান ব্রিজ থাইল্যান্ড, মালয়েশিয়া ও ভারতের শীর্ষ রোবোটিক অর্থোপেডিক সেন্টারে চিকিৎসা সমন্বয় করে। মাকো (MAKO) রোবোটিক প্রযুক্তির মাধ্যমে জয়েন্ট প্রতিস্থাপনের ফলে রোগী অপারেশনের পরদিনই হাঁটতে সক্ষম হন।",
+    fullDescription: "Mobility is life. MediBridge connects patients experiencing severe osteoarthritis, joint degeneration, or complex revision failures with robotic joint centers in Thailand, Malaysia, and India featuring MAKO and ROSA robotic arms for implant longevity and 24-hour post-op ambulation.",
+    fullDescriptionBn: "হাঁটুর ক্ষয়রোগ ও কোমরের জয়েন্ট ব্যথায় মেডিব্রিজ থাইল্যান্ড, মালয়েশিয়া ও ভারতের শীর্ষ রোবোটিক অর্থোপেডিক সেন্টারে চিকিৎসা সমন্বয় করে। মাকো (MAKO) রোবোটিক প্রযুক্তির মাধ্যমে জয়েন্ট প্রতিস্থাপনের ফলে রোগী অপারেশনের পরদিনই হাঁটতে সক্ষম হন।",
     heroImage: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1920&q=85",
     keyProcedures: ["MAKO Robotic Knee Replacement", "Total Hip Arthroplasty (Direct Anterior)", "Revision Joint Replacement", "Endoscopic Spine Decompression"],
     topCountries: [
@@ -1171,8 +1171,8 @@ export const specialtiesData: Specialty[] = [
     iconName: "Stethoscope",
     summary: "World-class living donor liver transplants, complex liver resection, and advanced hepatology care.",
     summaryBn: "আন্তর্জাতিক মানের লিভিং ডোনার লিভার ট্রান্সপ্ল্যান্ট, জটিল লিভার রিসেকশন ও হেপাটোবিলিয়ারি চিকিৎসা।",
-    fullDescription: "Liver diseases require exceptional tertiary expertise. Sun Breeze works with legendary liver transplant centers in India and Singapore that have performed thousands of living donor liver transplants (LDLT) with a survival outcome exceeding 95%, led by renowned transplant pioneers.",
-    fullDescriptionBn: "লিভার সিরোসিস ও জটিল হেপাটোবিলিয়ারি রোগে সান ব্রিজ ভারত ও সিঙ্গাপুরের শীর্ষ ট্রান্সপ্ল্যান্ট সেন্টারের সাথে সরাসরি যোগাযোগ নিশ্চিত করে, যেখানে ৯৫% এর অধিক সফলতায় লিভিং ডোনার লিভার প্রতিস্থাপন করা হয়।",
+    fullDescription: "Liver diseases require exceptional tertiary expertise. MediBridge works with legendary liver transplant centers in India and Singapore that have performed thousands of living donor liver transplants (LDLT) with a survival outcome exceeding 95%, led by renowned transplant pioneers.",
+    fullDescriptionBn: "লিভার সিরোসিস ও জটিল হেপাটোবিলিয়ারি রোগে মেডিব্রিজ ভারত ও সিঙ্গাপুরের শীর্ষ ট্রান্সপ্ল্যান্ট সেন্টারের সাথে সরাসরি যোগাযোগ নিশ্চিত করে, যেখানে ৯৫% এর অধিক সফলতায় লিভিং ডোনার লিভার প্রতিস্থাপন করা হয়।",
     heroImage: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1920&q=85",
     keyProcedures: ["Living Donor Liver Transplant (LDLT)", "Pediatric Liver Transplantation", "Complex Liver Resection (Hepatectomy)", "TACE & Radiofrequency Ablation for HCC"],
     topCountries: [
@@ -1230,8 +1230,8 @@ export const specialtiesData: Specialty[] = [
     iconName: "Baby",
     summary: "Advanced reproductive technologies, ICSI, PGT genetic screening, and donor egg/sperm coordination.",
     summaryBn: "উন্নত রিপ্রোডাক্টিভ টেকনোলজি, ICSI, প্রি-ইমপ্লান্টেশন জেনেটিক স্ক্রিনিং (PGT) এবং ফার্টিলিটি কেয়ার।",
-    fullDescription: "Building a family is a deeply personal journey. Sun Breeze connects couples facing complex infertility, repeated IVF failures, or genetic disease risks with premier fertility clinics in Malaysia, Thailand, and Turkey offering advanced ICSI, Time-Lapse Embryo Monitoring, and Pre-Implantation Genetic Testing (PGT-A).",
-    fullDescriptionBn: "সন্তানহীনতায় ভুগছেন এমন দম্পতিদের জন্য সান ব্রিজ মালয়েশিয়া, থাইল্যান্ড এবং তুরস্কের শীর্ষ আইভিএফ সেন্টারে সমন্বয় করে। সর্বাধুনিক আইসিএসআই (ICSI), পিজিটি-এ জেনেটিক স্ক্রিনিং এবং টাইম-ল্যাপস ইনকিউবেটর প্রযুক্তি নিশ্চিত করে সর্বোচ্চ গর্ভধারণের সাফল্য।",
+    fullDescription: "Building a family is a deeply personal journey. MediBridge connects couples facing complex infertility, repeated IVF failures, or genetic disease risks with premier fertility clinics in Malaysia, Thailand, and Turkey offering advanced ICSI, Time-Lapse Embryo Monitoring, and Pre-Implantation Genetic Testing (PGT-A).",
+    fullDescriptionBn: "সন্তানহীনতায় ভুগছেন এমন দম্পতিদের জন্য মেডিব্রিজ মালয়েশিয়া, থাইল্যান্ড এবং তুরস্কের শীর্ষ আইভিএফ সেন্টারে সমন্বয় করে। সর্বাধুনিক আইসিএসআই (ICSI), পিজিটি-এ জেনেটিক স্ক্রিনিং এবং টাইম-ল্যাপস ইনকিউবেটর প্রযুক্তি নিশ্চিত করে সর্বোচ্চ গর্ভধারণের সাফল্য।",
     heroImage: "https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=1920&q=85",
     keyProcedures: ["Intracytoplasmic Sperm Injection (ICSI)", "PGT-A Chromosomal Screening", "EmbryoScope Time-Lapse Monitoring", "Endometrial Receptivity Analysis (ERA)"],
     topCountries: [
@@ -1342,8 +1342,8 @@ export const demoTestimonials: Testimonial[] = [
     treatmentBn: "মিনিমালি ইনভেসিভ কার্ডিয়াক বাইপাস",
     destination: "Thailand",
     hospitalName: "Bumrungrad International Hospital",
-    quote: "Sun Breeze coordinated my complete case within 48 hours. From hospital admission to airport transfer in Bangkok, every single detail was handled with precision and dignity.",
-    quoteBn: "সান ব্রিজ মাত্র ৪৮ ঘণ্টার মধ্যে আমার পুরো মেডিকেল কেস প্রস্তুত করে দেয়। ব্যাংককে হাসপাতালে ভর্তি থেকে শুরু করে এয়ারপোর্ট ট্রান্সফার—সবকিছু নিখুঁত ও সম্মানজনক ছিল।",
+    quote: "MediBridge coordinated my complete case within 48 hours. From hospital admission to airport transfer in Bangkok, every single detail was handled with precision and dignity.",
+    quoteBn: "মেডিব্রিজ মাত্র ৪৮ ঘণ্টার মধ্যে আমার পুরো মেডিকেল কেস প্রস্তুত করে দেয়। ব্যাংককে হাসপাতালে ভর্তি থেকে শুরু করে এয়ারপোর্ট ট্রান্সফার—সবকিছু নিখুঁত ও সম্মানজনক ছিল।",
     year: 2024,
     isDemo: false,
   },
@@ -1378,16 +1378,16 @@ export const demoTestimonials: Testimonial[] = [
 export const faqItems: FAQItem[] = [
   {
     id: "faq-1",
-    question: "How does Sun Breeze Healthcare select partner hospitals?",
-    questionBn: "সান ব্রিজ হেলথকেয়ার কীভাবে পার্টনার হাসপাতাল নির্বাচন করে?",
+    question: "How does MediBridge Healthcare select partner hospitals?",
+    questionBn: "মেডিব্রিজ হেলথকেয়ার কীভাবে পার্টনার হাসপাতাল নির্বাচন করে?",
     answer: "We partner exclusively with internationally accredited tertiary institutions (such as JCI, NABH, or equivalent national academic apex centres) that undergo rigorous credentialing for patient safety, clinical outcomes, and dedicated international service desks.",
     answerBn: "আমরা কেবল আন্তর্জাতিকভাবে অ্যাক্রিডিটেড (যেমন JCI, NABH বা সমমানের শীর্ষ একাডেমিক) টারশিয়ারি হাসপাতালের সাথে কাজ করি, যাদের ক্লিনিকাল সাফল্য এবং আন্তর্জাতিক রোগী সেবায় প্রমাণিত ট্র্যাক রেকর্ড রয়েছে।",
     category: "General",
   },
   {
     id: "faq-2",
-    question: "Do I pay additional fees to Sun Breeze for hospital coordination?",
-    questionBn: "হাসপাতাল সমন্বয়ের জন্য সান ব্রিজকে কি অতিরিক্ত ফি দিতে হয়?",
+    question: "Do I pay additional fees to MediBridge for hospital coordination?",
+    questionBn: "হাসপাতাল সমন্বয়ের জন্য মেডিব্রিজকে কি অতিরিক্ত ফি দিতে হয়?",
     answer: "No. You pay the hospital's official published or contracted medical treatment rates directly to the hospital. Our case review, guidance, and primary coordination services are completely free of hidden markups for patients.",
     answerBn: "না। আপনি সরাসরি হাসপাতালের নির্ধারিত চিকিৎসা ফি পরিশোধ করেন। আমাদের কেস রিভিউ, দিকনির্দেশনা ও প্রাথমিক সমন্বয় সেবায় কোনো ধরনের গোপন চার্জ বা অতিরিক্ত মূল্য যুক্ত থাকে না।",
     category: "Cost & Payment",

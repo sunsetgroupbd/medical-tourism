@@ -520,7 +520,7 @@ export function PatientPortalClient({ initialTrack = "" }: PatientPortalClientPr
                   <div className="pt-4 border-t border-[#E1E7E8] flex flex-col sm:flex-row gap-3">
                     <Button
                       href={`https://wa.me/8801730000000?text=${encodeURIComponent(
-                        `Hello Sun Breeze Healthcare, I would like to proceed with admission for my case ${activeCase.id}.`
+                        `Hello MediBridge Healthcare, I would like to proceed with admission for my case ${activeCase.id}.`
                       )}`}
                       variant="teal"
                       size="md"
@@ -667,7 +667,7 @@ export function PatientPortalClient({ initialTrack = "" }: PatientPortalClientPr
                   <div className="space-y-2 pt-2">
                     <Button
                       href={`https://wa.me/${activeCase.coordinator.whatsapp}?text=${encodeURIComponent(
-                        `Hello ${activeCase.coordinator.name}, I am tracking case ${activeCase.id} on Sun Breeze Healthcare.`
+                        `Hello ${activeCase.coordinator.name}, I am tracking case ${activeCase.id} on MediBridge Healthcare.`
                       )}`}
                       variant="teal"
                       size="sm"
@@ -703,7 +703,7 @@ export function PatientPortalClient({ initialTrack = "" }: PatientPortalClientPr
                 <p className="text-xs text-white/80 leading-relaxed">
                   {locale === "bn"
                     ? "সান ব্রীজ হেলথকেয়ার প্রতিটি রোগীকে হাসপাতালের আনুষ্ঠানিক নির্ধারিত মূল্যে সেবা দেয়। কোনো অতিরিক্ত মধ্যস্থতাকারী ফি নেওয়া হয় না।"
-                    : "All medical expenses are billed directly by accredited partner hospitals. Sun Breeze adds zero hidden coordination fees."}
+                    : "All medical expenses are billed directly by accredited partner hospitals. MediBridge adds zero hidden coordination fees."}
                 </p>
                 <div className="pt-2 border-t border-white/10 text-xs text-white/70">
                   Dhaka Desk: <span className="font-mono font-bold text-white">+880 1730 000000</span>

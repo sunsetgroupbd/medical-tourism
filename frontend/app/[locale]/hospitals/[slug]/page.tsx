@@ -41,7 +41,7 @@ export async function generateMetadata({
 
   if (!hospital) {
     return {
-      title: "Hospital Not Found | Sun Breeze Healthcare",
+      title: "Hospital Not Found | MediBridge Healthcare",
     };
   }
 
@@ -50,7 +50,7 @@ export async function generateMetadata({
   const country = (locale === "bn" && hospital.countryBn) ? hospital.countryBn : hospital.country;
 
   return {
-    title: `${name} (${city}, ${country}) | Verified Partner | Sun Breeze Healthcare`,
+    title: `${name} (${city}, ${country}) | Verified Partner | MediBridge Healthcare`,
     description: locale === "bn" ? hospital.descriptionBn : hospital.description,
   };
 }
@@ -82,7 +82,7 @@ export default async function HospitalDetailsPage({
         : `Are Bengali and English language translation services available at ${name}?`,
       answer: locale === "bn"
         ? `হ্যাঁ, সান ব্রীজ হেলথকেয়ারের মাধ্যমে আন্তর্জাতিক রোগী বিভাগে বাংলা ও ইংরেজি সমন্বয়কারী এবং ডেডিকেটেড ইন্টারপ্রেটার সহায়তা নিশ্চিত করা হয়। ডাক্তার কনসালটেশন থেকে শুরু করে রিপোর্ট ব্যাখ্যায় আপনি সার্বক্ষণিক সহায়তা পাবেন।`
-        : `Yes. Sun Breeze Healthcare arranges dedicated international patient coordinators and interpreters for clear communication throughout consultations, investigations, and hospital admissions.`,
+        : `Yes. MediBridge Healthcare arranges dedicated international patient coordinators and interpreters for clear communication throughout consultations, investigations, and hospital admissions.`,
     },
     {
       id: "faq-payment",
@@ -109,7 +109,7 @@ export default async function HospitalDetailsPage({
         : `How is accommodation coordinated for patient attendants and family?`,
       answer: locale === "bn"
         ? `হাসপাতালের নিজস্ব আন্তর্জাতিক গেস্ট স্যুট অথবা হাসপাতালের সংলগ্ন নিরাপদ পার্টনার হোটেল ও সার্ভিসড অ্যাপার্টমেন্টে সাশ্রয়ী থাকার ব্যবস্থা সান ব্রীজ টিম আগে থেকেই নিশ্চিত করে।`
-        : `Sun Breeze Healthcare assists in booking patient attendant suites within the hospital or partner serviced apartments and hotels within walking distance of the facility.`,
+        : `MediBridge Healthcare assists in booking patient attendant suites within the hospital or partner serviced apartments and hotels within walking distance of the facility.`,
     },
   ];
 
@@ -518,7 +518,7 @@ export default async function HospitalDetailsPage({
                 </div>
                 <div className="flex items-center space-x-2">
                   <Mail className="w-3.5 h-3.5 text-[#147D78] shrink-0" />
-                  <span>inquiry@sunbreezehealthcare.com</span>
+                  <span>inquiry@medibridgehealthcare.com</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Clock className="w-3.5 h-3.5 text-[#147D78] shrink-0" />
